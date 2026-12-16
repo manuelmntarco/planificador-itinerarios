@@ -15,7 +15,7 @@ before opening an issue or a pull request.*
 ## 1. Cómo empezar / Getting started
 
 ```bash
-git clone https://github.com/albertoieszaidinvergeles/planificador-itinerarios.git
+git clone https://github.com/manuelmntarco/planificador-itinerarios.git
 cd planificador-itinerarios
 ```
 
@@ -43,13 +43,13 @@ an explanation: it is not a matter of taste, the assignment forbids them.*
 
 ## 3. Informar de un error / Reporting a bug
 
-1. Busca si el error ya está reportado en [Issues](https://github.com/albertoieszaidinvergeles/planificador-itinerarios/issues).
+1. Busca si el error ya está reportado en [Issues](https://github.com/manuelmntarco/planificador-itinerarios/issues).
 2. Abre un issue con la **plantilla de error**, indicando: aplicación (App 1 / App 2), URL,
    pasos para reproducirlo, resultado esperado y entorno.
 3. **Nunca incluyas secretos:** ni `AI_API_KEY`, ni `CLERK_SECRET_KEY`, ni valores reales de
    `.env`. Las claves publicables de Vercel/Clerk sí son públicas por diseño.
 
-*Search existing [Issues](https://github.com/albertoieszaidinvergeles/planificador-itinerarios/issues)
+*Search existing [Issues](https://github.com/manuelmntarco/planificador-itinerarios/issues)
 first, then open one with the **bug report template** (app, URL, steps to reproduce, expected
 result, environment). **Never include secrets:** no `AI_API_KEY`, no `CLERK_SECRET_KEY`, no real
 `.env` values.*
@@ -124,7 +124,7 @@ before opening an issue or a pull request.
 ## 1. Getting started
 
 ```bash
-git clone https://github.com/albertoieszaidinvergeles/planificador-itinerarios.git
+git clone https://github.com/manuelmntarco/planificador-itinerarios.git
 cd planificador-itinerarios
 ```
 
@@ -146,7 +146,7 @@ an explanation: the assignment forbids them.
 ## 3. Reporting a bug
 
 Search existing
-[Issues](https://github.com/albertoieszaidinvergeles/planificador-itinerarios/issues) first, then
+[Issues](https://github.com/manuelmntarco/planificador-itinerarios/issues) first, then
 open one with the **bug report template** (app, URL, steps to reproduce, expected result,
 environment). **Never include secrets:** no `AI_API_KEY`, no `CLERK_SECRET_KEY`, no real `.env`
 values. Vercel/Clerk publishable keys are public by design.

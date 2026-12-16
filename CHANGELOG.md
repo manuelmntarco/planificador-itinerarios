@@ -122,7 +122,7 @@ siguiendo [Semantic Versioning](https://semver.org/lang/es/).
   [`docs/ERS.md`](docs/ERS.md) v1.0/2.0, [`docs/PropuestaFases.md`](docs/PropuestaFases.md), and
   [`docs/ResumenEnunciado.md`](docs/ResumenEnunciado.md).*
 
-[1.0.0]: https://github.com/albertoieszaidinvergeles/planificador-itinerarios/commits/main
-[0.2.0]: https://github.com/albertoieszaidinvergeles/planificador-itinerarios/commits/main
-[0.1.0]: https://github.com/albertoieszaidinvergeles/planificador-itinerarios/commits/main
-[0.0.1]: https://github.com/albertoieszaidinvergeles/planificador-itinerarios/commits/main
+[1.0.0]: https://github.com/manuelmntarco/planificador-itinerarios/commits/main
+[0.2.0]: https://github.com/manuelmntarco/planificador-itinerarios/commits/main
+[0.1.0]: https://github.com/manuelmntarco/planificador-itinerarios/commits/main
+[0.0.1]: https://github.com/manuelmntarco/planificador-itinerarios/commits/main

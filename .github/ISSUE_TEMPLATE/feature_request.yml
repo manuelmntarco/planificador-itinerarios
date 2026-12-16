@@ -11,10 +11,10 @@ body:
       value: |
         **Regla de alcance:** una sola pantalla, un solo formulario, una sola función útil y una
         sola API de IA. **Cero persistencia**, sin CRUD y sin pantallas adicionales
-        (ver [`CONTRIBUTING.md`](https://github.com/albertoieszaidinvergeles/planificador-itinerarios/blob/main/CONTRIBUTING.md)).
+        (ver [`CONTRIBUTING.md`](https://github.com/manuelmntarco/planificador-itinerarios/blob/main/CONTRIBUTING.md)).
 
         **Scope rule:** one screen, one form, one useful function, one AI API. **Zero
-        persistence**, no CRUD, no extra screens (see [`CONTRIBUTING.md`](https://github.com/albertoieszaidinvergeles/planificador-itinerarios/blob/main/CONTRIBUTING.md)).
+        persistence**, no CRUD, no extra screens (see [`CONTRIBUTING.md`](https://github.com/manuelmntarco/planificador-itinerarios/blob/main/CONTRIBUTING.md)).
   - type: dropdown
     id: app
     attributes:

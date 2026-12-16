@@ -19,11 +19,11 @@
    *Preferred channel: open the repository's **Security** tab → **Report a vulnerability**
    (private vulnerability report). Only the maintainers see it.*
 2. **Si la opción no aparece** (depende de la configuración del repositorio): contacta con los
-   mantenedores a través de GitHub ([`@albertoieszaidinvergeles`](https://github.com/albertoieszaidinvergeles))
+   mantenedores a través de GitHub ([`@manuelmntarco`](https://github.com/manuelmntarco))
    indicando que el asunto es confidencial y **sin detallar la vulnerabilidad en un issue
    público**; el equipo abrirá un canal privado contigo.
    *If the option is not visible (it depends on repository settings), contact the maintainers via
-   GitHub ([`@albertoieszaidinvergeles`](https://github.com/albertoieszaidinvergeles)) stating the
+   GitHub ([`@manuelmntarco`](https://github.com/manuelmntarco)) stating the
    matter is confidential **without detailing the vulnerability in a public issue**; the team will
    open a private channel with you.*
 
@@ -101,7 +101,7 @@ production.*
 1. **Preferred channel:** go to the repository's **Security** tab → **Report a vulnerability**
    (private vulnerability report). Only the maintainers see it.
 2. **If the option is not visible** (it depends on repository settings): contact the maintainers
-   via GitHub ([`@albertoieszaidinvergeles`](https://github.com/albertoieszaidinvergeles)) stating
+   via GitHub ([`@manuelmntarco`](https://github.com/manuelmntarco)) stating
    the matter is confidential **without detailing the vulnerability in a public issue**; the team
    will open a private channel with you.
 

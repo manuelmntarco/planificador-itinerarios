@@ -160,7 +160,7 @@ docker compose down
 sudo apt-get update && sudo apt-get install -y docker.io docker-compose-v2 docker-buildx
 sudo systemctl enable --now docker
 sudo usermod -aG docker ubuntu   # después, salir (exit) y volver a entrar
-git clone https://github.com/albertoieszaidinvergeles/planificador-itinerarios.git
+git clone https://github.com/manuelmntarco/planificador-itinerarios.git
 ```
 
 ```powershell

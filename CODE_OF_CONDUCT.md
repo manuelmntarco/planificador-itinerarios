@@ -7,7 +7,7 @@ Nuestro proyecto adopta el **Contrato de Colaboradores** (*Contributor Covenant*
 versión canónica en inglés aparece más abajo.
 
 > **Cómo reportar:** cualquier conducta inaceptable debe comunicarse a los mantenedores del
-> repositorio a través de **GitHub** ([`@albertoieszaidinvergeles`](https://github.com/albertoieszaidinvergeles)).
+> repositorio a través de **GitHub** ([`@manuelmntarco`](https://github.com/manuelmntarco)).
 > No hace falta escribir en un issue público: indica que prefieres un canal privado y el equipo
 > trasladará la conversación a uno. Las **vulnerabilidades** se reportan por el camino indicado en
 > [`SECURITY.md`](SECURITY.md).
@@ -103,7 +103,7 @@ Las directrices de impacto en la comunidad se inspiraron en el modelo de aplicac
 
 > **How to report:** abusive, harassing, or otherwise unacceptable behavior may be reported to the
 > maintainers of this repository through **GitHub**
-> ([`@albertoieszaidinvergeles`](https://github.com/albertoieszaidinvergeles)). You do not have to
+> ([`@manuelmntarco`](https://github.com/manuelmntarco)). You do not have to
 > open a public issue: say that you prefer a private channel and the team will move the
 > conversation there. **Security vulnerabilities** are reported as described in
 > [`SECURITY.md`](SECURITY.md).

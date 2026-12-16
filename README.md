@@ -5,7 +5,9 @@
 **Necesidad:** una persona que visita una ciudad quiere ideas sencillas para organizar un día. Introduce ciudad, fecha, número de personas y gustos, y la mini aplicación web le devuelve un plan de un día usando **una API de inteligencia artificial**, en **una sola pantalla**.  
 
 **Asignatura:** Desarrollo de componentes software para sistemas de aprendizaje automático · UD1 «Mini aplicación web con una API de IA».
-**Miembros:** Alberto Ortiz Sánchez y Manuel Montalban Arco
+**Autores:** Manuel Montalban Arco ([@manuelmntarco](https://github.com/manuelmntarco)) y Alberto Ortiz Sánchez (coautor).
+
+> **Repositorio:** el original estaba en la cuenta de GitHub de Alberto, que ya no está disponible. En diciembre de 2026 se trasladó a esta cuenta con todo el historial, las ramas de trabajo y la autoría de cada commit.
 
 > **Regla de alcance:** una sola pantalla, un solo formulario, una sola función útil y una sola API de IA (OpenRouter). **Cero persistencia** (sin BD, sin `localStorage`), sin CRUD y sin pantallas adicionales. Ver [`docs/ERS.md`](docs/ERS.md).
 
@@ -199,7 +201,9 @@ H0 inicio · H1 backend mínimo · H2 contrato y errores · H3 pruebas · H4 fro
 **Need:** A city visitor wants simple ideas to organize a single day. They input the city, date, number of people, and preferences, and the web mini-app returns a one-day plan using **an AI API**, all on **a single screen**.
 
 **Course:** Software Component Development for Machine Learning Systems · UD1 "Mini web application with an AI API".
-**Team:** Alberto Ortiz Sánchez and Manuel Montalban Arco
+**Authors:** Manuel Montalban Arco ([@manuelmntarco](https://github.com/manuelmntarco)) and Alberto Ortiz Sánchez (co-author).
+
+> **Repository:** the original lived in Alberto's GitHub account, which is no longer available. In December 2026 it was moved to this account with its full history, working branches and per-commit authorship.
 
 > **Scope Rule:** A single screen, a single form, a single useful function, and a single AI API (OpenRouter). **Zero persistence** (no database, no `localStorage`), no CRUD operations, and no extra screens. See [`docs/ERS.md`](docs/ERS.md).
 
