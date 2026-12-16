@@ -60,7 +60,7 @@ planificador-itinerarios/
 ├── CONTRIBUTING.md           # guía de contribución / contributing guide (ES + EN)
 ├── CODE_OF_CONDUCT.md        # código de conducta / code of conduct (ES + EN)
 ├── SECURITY.md               # política de seguridad / security policy (ES + EN)
-├── .github/                  # plantillas de issues/PR · CI · Dependabot
+├── .github/                  # plantillas de issues/PR · CI
 ├── docs/
 │   ├── ERS.md            # ERS (entregable «ERS», plantilla del docente)
 │   ├── evidencias/figma/ # bocetos de Figma (solo referencia visual, ver ERS Anexo B)
@@ -174,7 +174,7 @@ La suite cubre: entrada válida (una sola llamada al mock), entrada inválida (4
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Contrato de Colaboradores 2.1 (versión canónica en inglés + traducción) |
 | [SECURITY.md](SECURITY.md) | Política de seguridad: reporte de vulnerabilidades **vía GitHub** |
 | [LICENSE](LICENSE) | Licencia **MIT** |
-| [`.github/`](.github/) | Plantillas de issues (error, idea, documentación), plantilla de PR, workflow de CI y Dependabot |
+| [`.github/`](.github/) | Plantillas de issues (error, idea, documentación), plantilla de PR y workflow de CI |
 
 > El CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) ejecuta en cada PR las suites de
 > ambos backends, la compilación de ambos frontends y la comprobación de enlaces y anclas de todos
@@ -297,7 +297,7 @@ The test suite validates: valid input (single mock call), invalid input (422 sta
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Contributor Covenant 2.1 (canonical English + translation) |
 | [SECURITY.md](SECURITY.md) | Security policy: vulnerability reports **via GitHub** |
 | [LICENSE](LICENSE) | **MIT** license |
-| [`.github/`](.github/) | Issue templates (bug, idea, docs), PR template, CI workflow, and Dependabot |
+| [`.github/`](.github/) | Issue templates (bug, idea, docs), PR template, and CI workflow |
 
 > The CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs on every PR: both backend
 > suites, both frontend builds, and a link/anchor check across all Markdown files (custom script in
